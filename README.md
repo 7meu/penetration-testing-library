@@ -1,5 +1,5 @@
 ## Overview
-My (partial) methodology for offensive security / penetration testing, covering everything from networking and enumeration to privilege escalation, Active Directory attacks, web exploitation, wireless attacks and post-exploitation techniques. Not just a collection of notes - also a practical reference that helps both learning and real-world assessment workflows.
+My (partial) methodology for offensive security / penetration testing, covering everything from networking and enumeration to privilege escalation, Active Directory attacks, web exploitation, wireless attacks and post-exploitation techniques.
 
 ## Key Features
 - **Clear theoretical explanations**
@@ -7,7 +7,7 @@ My (partial) methodology for offensive security / penetration testing, covering 
 - **Formal vulnerability descriptions** written in a style suitable for professional reporting
 - **Remediation recommendations** (report-ready)
 - **Security tools** / pre-compiled binaries
-- **Ongoing updates** to improve clarity, depth, and technical coverage.
+- **Ongoing updates**
 
 ## Notes
   - **01. Enumeration**
@@ -180,6 +180,9 @@ My (partial) methodology for offensive security / penetration testing, covering 
   - [11. Command Injections.md](Notes/11.%20Command%20Injections.md)
   - [12. SQL Injection.md](Notes/12.%20SQL%20Injection.md)
   - **13. XSS**
+    - [advanced.md](Notes/13.%20XSS/advanced.md)
+    - [csp.md](Notes/13.%20XSS/csp.md)
+    - [internal-attacks.md](Notes/13.%20XSS/internal-attacks.md)
     - [rce.md](Notes/13.%20XSS/rce.md)
     - [session-hijacking.md](Notes/13.%20XSS/session-hijacking.md)
   - [14. Login Brute Forcing.md](Notes/14.%20Login%20Brute%20Forcing.md)
@@ -213,3 +216,30 @@ My (partial) methodology for offensive security / penetration testing, covering 
     - [wep-iv-attack.md](Notes/27.%20Wi-Fi%20Hacking/wep-iv-attack.md)
     - [wpa-psk-handshake-crack.md](Notes/27.%20Wi-Fi%20Hacking/wpa-psk-handshake-crack.md)
     - [wps-attacks.md](Notes/27.%20Wi-Fi%20Hacking/wps-attacks.md)
+  - **28. Injection Attacks**
+    - [ldap.md](Notes/28.%20Injection%20Attacks/ldap.md)
+    - [pdf-generation.md](Notes/28.%20Injection%20Attacks/pdf-generation.md)
+    - [xpath.md](Notes/28.%20Injection%20Attacks/xpath.md)
+  - **29. NoSQL Injection**
+    - [auth-bypass.md](Notes/29.%20NoSQL%20Injection/auth-bypass.md)
+    - [data-extraction.md](Notes/29.%20NoSQL%20Injection/data-extraction.md)
+    - [intro.md](Notes/29.%20NoSQL%20Injection/intro.md)
+    - [prevention.md](Notes/29.%20NoSQL%20Injection/prevention.md)
+    - [server-side-js.md](Notes/29.%20NoSQL%20Injection/server-side-js.md)
+    - [tools.md](Notes/29.%20NoSQL%20Injection/tools.md)
+  - **30. Attacking Authentication Mechanisms**
+    - [jwt.md](Notes/30.%20Attacking%20Authentication%20Mechanisms/jwt.md)
+    - [oauth.md](Notes/30.%20Attacking%20Authentication%20Mechanisms/oauth.md)
+    - [saml.md](Notes/30.%20Attacking%20Authentication%20Mechanisms/saml.md)
+  - **31. CSRF**
+    - [cors.md](Notes/31.%20CSRF/cors.md)
+    - [csrf.md](Notes/31.%20CSRF/csrf.md)
+  - **32. TLS Attacks**
+    - [compression.md](Notes/32.%20TLS%20Attacks/compression.md)
+    - [further-attacks.md](Notes/32.%20TLS%20Attacks/further-attacks.md)
+    - [heartbleed.md](Notes/32.%20TLS%20Attacks/heartbleed.md)
+    - [padding-oracles.md](Notes/32.%20TLS%20Attacks/padding-oracles.md)
+  - **33. HTTP Attacks**
+    - [host-header-attacks.md](Notes/33.%20HTTP%20Attacks/host-header-attacks.md)
+    - [session-puzzling.md](Notes/33.%20HTTP%20Attacks/session-puzzling.md)
+    - [web-cache-poisoning.md](Notes/33.%20HTTP%20Attacks/web-cache-poisoning.md)
